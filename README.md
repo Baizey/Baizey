@@ -5,7 +5,8 @@ I like programming
 Current (active) projects:
 
 - Universal Automatic Currency Converter (extension for chrome/firefox/edge)
-- pi-agent-tools (extension for pi.dev, implementing: subagent system, persona registry, fully atomic policy system on io/web/shell/code and nice to have features)
+- pi.lot and pi.server (pi.dev harness extension) Core features: fully flexible and 'agent owned' subagent system, a deep policy system which acts on a file/directory and network level, also minor niceties: roles and persona's owned by the agent(s), web search, a much nicer (imo) visual display of the conversation, with options between various display detail levels: conversation, compact, truncated or full
+- spofify - its spotify, but in spaaaaace, or something, idk its kind of of an ever evolving experiment, started out being a helping tool of going spotify -> plex/jellyfin, and has slowly morphed into its own beast including everything from web/native-desktop apps to all manors of meta-data fetchers
 
 Current (inactive?) projects:
 
